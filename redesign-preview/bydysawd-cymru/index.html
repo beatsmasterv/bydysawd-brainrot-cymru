@@ -28,6 +28,70 @@
 @media(max-width:850px){.world-hero-grid{grid-template-columns:1fr 1fr;gap:25px}.world-emblem{height:380px}.split{gap:38px}.realm-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.world-hero-grid{grid-template-columns:1fr;padding:60px 0 82px}.world-emblem{height:285px;grid-row:1}.world-copy h1{font-size:clamp(48px,13vw,70px)}.facts-grid{grid-template-columns:1fr}.facts-grid>div{border-right:0;border-bottom:1px solid var(--bbc-line)}.facts-grid>div:last-child{border:0}.section{padding:62px 0}.split{grid-template-columns:1fr;gap:22px}.realm-grid,.factions,.mystery-grid,.world-links{grid-template-columns:1fr}.realm-card{min-height:150px}.timeline:before{left:67px}.time-row{grid-template-columns:48px 1fr;gap:32px}.time-row:before{left:62px}.time-card{padding:16px}.story-feature{grid-template-columns:1fr;padding:24px}.hero-baseline{padding-inline:16px;font-size:7px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.world-link{transition:none}}
+
+/* Bydysawd Cymru — approved neon-fantasy brand direction */
+:root{
+ --bbc-void:#0b0b12;--bbc-night:#0b0b12;--bbc-ink:#11101b;
+ --bbc-panel:rgba(16,13,29,.88);--bbc-panel-solid:#100d1d;
+ --bbc-paper:#f7f1ff;--bbc-muted:#c2b9d2;--bbc-dim:#8d829e;
+ --bbc-gold:#ffa726;--bbc-gold-bright:#ffd166;
+ --bbc-red:#ff00b8;--bbc-red-bright:#ff55d0;
+ --bbc-teal:#00e8ff;--bbc-violet:#6a00ff;
+ --bbc-line:rgba(174,126,255,.2);--bbc-line-strong:rgba(0,232,255,.48);
+}
+body::before{
+ background:radial-gradient(ellipse at 10% 8%,rgba(0,232,255,.13),transparent 34%),
+ radial-gradient(ellipse at 86% 16%,rgba(255,0,184,.16),transparent 38%),
+ radial-gradient(ellipse at 50% 100%,rgba(106,0,255,.15),transparent 44%),
+ linear-gradient(180deg,#080711 0%,#0b0b12 58%,#080711 100%);
+}
+.topbar{background:rgba(8,7,17,.9);border-bottom-color:rgba(174,126,255,.25)}
+.brand-mark{
+ border:1px solid rgba(0,232,255,.75);color:#fff;
+ background:radial-gradient(circle,rgba(255,0,184,.22),rgba(106,0,255,.12) 62%,transparent 70%);
+ box-shadow:inset 0 0 22px rgba(255,0,184,.2),0 0 22px rgba(0,232,255,.2),0 0 34px rgba(106,0,255,.2);
+}
+.brand-name{font-family:var(--bbc-serif);font-size:13px;letter-spacing:.08em;text-shadow:0 0 16px rgba(255,0,184,.35)}
+.brand-sub{color:#a99aba;letter-spacing:.13em}
+.nav-link:hover,.nav-link[aria-current=page]{color:#00e8ff}
+.nav-cta{border-color:rgba(255,0,184,.55);color:#ffd7f5}
+.world-hero{
+ background:radial-gradient(ellipse at 76% 38%,rgba(0,166,255,.2),transparent 34%),
+ radial-gradient(ellipse at 22% 14%,rgba(255,0,184,.2),transparent 35%),
+ radial-gradient(ellipse at 50% 100%,rgba(106,0,255,.17),transparent 46%),
+ linear-gradient(125deg,#090817,#0b0b12 65%,#07121d);
+}
+.world-hero:before{
+ opacity:.22;background-image:linear-gradient(rgba(0,232,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,0,184,.10) 1px,transparent 1px);
+}
+.world-copy h1 em,.display-title em{color:#ff55d0;text-shadow:0 0 24px rgba(255,0,184,.25)}
+.world-tagline,.eyebrow,.section-index,.section-heading .section-index{color:#00e8ff}
+.world-intro,.section-intro,.body-copy p{color:#c9c0d6}
+.world-emblem{
+ border:1px solid rgba(0,232,255,.35);
+ background:radial-gradient(ellipse at 50% 48%,rgba(255,0,184,.2),transparent 40%),
+ radial-gradient(ellipse at 50% 55%,rgba(0,166,255,.17),transparent 62%),
+ linear-gradient(160deg,rgba(18,10,35,.82),rgba(7,9,18,.25));
+ box-shadow:0 0 55px rgba(106,0,255,.2),inset 0 0 55px rgba(255,0,184,.08);
+}
+.world-moon{border-color:rgba(255,0,184,.4);box-shadow:0 0 100px rgba(0,232,255,.17);background:radial-gradient(circle at 42% 38%,rgba(0,232,255,.18),rgba(106,0,255,.1) 55%,transparent 72%)}
+.world-gate{border-color:rgba(0,232,255,.7);color:#ffd166;text-shadow:0 0 24px #ff00b8;box-shadow:0 0 65px rgba(255,0,184,.18),inset 0 0 45px rgba(0,232,255,.13)}
+.world-gate:before{border-color:rgba(255,0,184,.42)}
+.world-hills{background:linear-gradient(160deg,transparent 15%,#111025 16% 36%,transparent 37%),linear-gradient(20deg,#080b16 48%,transparent 49%)}
+.facts-grid strong{color:#ffd166}
+.button-primary{background:linear-gradient(120deg,#ff00b8,#6a00ff 58%,#00a6ff);color:white;border:1px solid rgba(0,232,255,.55);box-shadow:0 10px 34px rgba(106,0,255,.28)}
+.button-primary:hover{background:linear-gradient(120deg,#ff55d0,#8c35ff 58%,#35caff)}
+.button-quiet{border-color:rgba(0,232,255,.4);color:#e9e1f7}
+.button-quiet:hover{border-color:#ff00b8;background:rgba(255,0,184,.08)}
+.realm-card,.faction,.mystery,.world-link,.time-card{border-color:rgba(174,126,255,.22);background:linear-gradient(145deg,rgba(22,15,42,.9),rgba(10,11,23,.88))}
+.realm-card b,.world-link span{color:#00e8ff}
+.faction-mark{border-color:rgba(0,232,255,.35);color:#ffd166}
+.artifact{border-color:rgba(255,0,184,.3);background:radial-gradient(ellipse at 85% 10%,rgba(106,0,255,.18),transparent 32%),linear-gradient(145deg,rgba(22,15,42,.95),rgba(8,11,17,.95))}
+.artifact blockquote{color:#ffd166}
+.story-feature{border-color:rgba(0,232,255,.3);background:radial-gradient(ellipse at 80% 50%,rgba(255,0,184,.14),transparent 35%),linear-gradient(110deg,rgba(22,15,42,.94),rgba(10,11,23,.9))}
+.world-link:hover{border-color:#00e8ff;box-shadow:0 0 24px rgba(106,0,255,.18)}
+.hero-baseline{border-color:rgba(174,126,255,.2);color:#a99aba}
+@media(max-width:650px){.brand-name{font-size:11px}.brand-sub{font-size:6px}}
 </style>
 </head>
 <body>
