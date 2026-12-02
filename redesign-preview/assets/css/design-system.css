@@ -277,3 +277,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .unfactioned-icon{display:flex;align-items:center;justify-content:center;flex:0 0 38px;width:38px;height:38px;border:1px solid rgba(232,226,212,.45);border-radius:50%;font-size:20px;color:#e8e2d4}
 .home-unfactioned strong{margin-right:4px}
 @media(max-width:650px){.home-faction-card .faction-icon{width:38px;height:38px;margin-bottom:14px}}
+
+
+/* Full-width cinematic homepage hero */
+.hero-home{min-height:clamp(650px,78svh,900px);height:78svh;max-height:900px;align-items:stretch;background:#07090d url("../images/bydysawd-cymru-banner.jpg") center 44%/cover no-repeat}
+.hero-home::before{z-index:0;background:linear-gradient(90deg,rgba(5,7,11,.94) 0%,rgba(5,7,11,.78) 30%,rgba(5,7,11,.30) 62%,rgba(5,7,11,.10) 100%),linear-gradient(0deg,rgba(5,7,11,.78) 0%,transparent 34%,rgba(5,7,11,.16) 100%)}
+.hero-home::after{z-index:-1;background:linear-gradient(135deg,rgba(8,10,15,.25),transparent 55%)}
+.hero-home .hero-grid{position:relative;z-index:1;width:min(100% - 52px,var(--bbc-container));height:100%;min-height:inherit;display:flex;align-items:center;padding-block:clamp(60px,9vh,110px)}
+.hero-home .hero-copy{max-width:min(720px,58%);padding:clamp(22px,3vw,42px);margin-left:0;background:linear-gradient(110deg,rgba(5,7,11,.55),rgba(5,7,11,.10));backdrop-filter:blur(2px)}
+.hero-home h1{font-size:clamp(52px,7.1vw,100px);max-width:780px;text-shadow:0 3px 28px rgba(0,0,0,.42)}
+.hero-home .lede{max-width:620px;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.hero-home .hero-kicker,.hero-home .hero-note{text-shadow:0 2px 12px rgba(0,0,0,.9)}
+.hero-world-teaser{position:absolute;right:0;bottom:42px;display:grid;gap:8px;padding:15px 19px;border-left:2px solid var(--bbc-gold);background:rgba(5,7,11,.58);backdrop-filter:blur(8px);text-decoration:none}
+.hero-world-teaser span{font:9px var(--bbc-mono);letter-spacing:.16em;color:var(--bbc-gold-bright)}
+.hero-world-teaser strong{font:700 12px var(--bbc-mono);letter-spacing:.08em;color:var(--bbc-paper)}
+@media(max-width:900px){.hero-home{min-height:680px;height:76svh;background-position:56% center}.hero-home .hero-copy{max-width:70%}}
+@media(max-width:650px){.hero-home{height:auto;min-height:690px;max-height:none;background-position:58% center}.hero-home::before{background:linear-gradient(90deg,rgba(5,7,11,.86),rgba(5,7,11,.42)),linear-gradient(0deg,rgba(5,7,11,.92) 0%,rgba(5,7,11,.20) 72%)}.hero-home .hero-grid{width:min(100% - 32px,var(--bbc-container));min-height:690px;align-items:flex-end;padding-block:60px 108px}.hero-home .hero-copy{max-width:100%;padding:18px 0;background:none;backdrop-filter:none}.hero-home h1{font-size:clamp(43px,12vw,62px)}.hero-home .lede{font-size:15px;line-height:1.65}.hero-world-teaser{left:0;right:auto;bottom:24px}.hero-home .hero-actions{gap:10px}.hero-home .button{font-size:9px;padding:12px 13px}}
