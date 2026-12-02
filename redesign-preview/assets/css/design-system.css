@@ -247,3 +247,23 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .home-about{padding:48px 0}
   .home-about-layout{grid-template-columns:1fr;gap:14px}
 }
+
+
+/* Canonical faction overview on the master homepage */
+.home-factions{padding-top:72px;padding-bottom:82px;border-top:1px solid var(--bbc-line);background:linear-gradient(180deg,rgba(13,19,28,.48),rgba(7,9,13,0))}
+.home-faction-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.home-faction-card{min-height:166px;padding:22px;border:1px solid var(--bbc-line);background:linear-gradient(145deg,rgba(20,29,41,.94),rgba(9,13,20,.96));position:relative;overflow:hidden}
+.home-faction-card::after{content:"";position:absolute;width:120px;height:120px;right:-75px;bottom:-85px;border-radius:50%;background:var(--faction-glow);filter:blur(38px);opacity:.55}
+.home-faction-card>span{position:relative;z-index:1;font:8px var(--bbc-mono);letter-spacing:.13em;color:var(--faction-color);text-transform:uppercase}
+.home-faction-card h3{position:relative;z-index:1;font:700 16px/1.4 var(--bbc-serif);margin:17px 0 7px;color:var(--bbc-paper)}
+.home-faction-card p{position:relative;z-index:1;color:var(--bbc-muted);font-size:13px;line-height:1.65;margin:0;max-width:330px}
+.faction-fire{--faction-color:#e26b5c;--faction-glow:rgba(210,63,62,.48)}
+.faction-mabinogi{--faction-color:#d7b879;--faction-glow:rgba(215,184,121,.4)}
+.faction-annwn{--faction-color:#79b59b;--faction-glow:rgba(71,153,117,.45)}
+.faction-crachach{--faction-color:#a995d2;--faction-glow:rgba(149,133,183,.48)}
+.faction-machine{--faction-color:#83b1cb;--faction-glow:rgba(91,139,170,.45)}
+.faction-late{--faction-color:#d9a45e;--faction-glow:rgba(214,166,111,.45)}
+.home-unfactioned{margin:18px 0 0;padding:18px 20px;border-left:2px solid #d9d5c8;background:rgba(255,255,255,.025);color:var(--bbc-muted);font-size:13px;line-height:1.7}
+.home-unfactioned strong{color:#e8e2d4}
+@media(max-width:900px){.home-faction-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.home-factions{padding-top:56px;padding-bottom:58px}.home-faction-grid{grid-template-columns:1fr}.home-faction-card{min-height:140px}}
