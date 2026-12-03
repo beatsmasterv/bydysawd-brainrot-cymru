@@ -344,3 +344,41 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .hero-home-shade{background:linear-gradient(0deg,rgba(5,7,11,.96) 0%,rgba(5,7,11,.72) 42%,rgba(5,7,11,.12) 100%)}
   .hero-home .hero-world-teaser{left:0;right:auto;bottom:20px}
 }
+
+
+/* Warhammer-inspired information architecture: strong image hero, clear intro, discovery tiles */
+.hero-home{height:clamp(590px,76svh,820px);min-height:590px;max-height:820px;display:block;position:relative;overflow:hidden;isolation:isolate;background:#07090d}
+.hero-home::before{display:none}
+.hero-home-image{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 46%;z-index:-2}
+.hero-home-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,6,10,.9) 0%,rgba(4,6,10,.62) 38%,rgba(4,6,10,.12) 76%,rgba(4,6,10,.08) 100%),linear-gradient(0deg,rgba(4,6,10,.72),transparent 36%,rgba(4,6,10,.10))}
+.hero-home-content{height:100%;min-height:0;display:flex;align-items:center;position:relative;z-index:1;padding-block:60px 82px}
+.hero-home .hero-copy{width:min(680px,58%);max-width:680px;padding:30px 0}
+.hero-home .hero-kicker{color:var(--bbc-gold-bright);text-shadow:0 2px 14px #000}
+.hero-home h1{font-size:clamp(48px,6.6vw,88px);margin:0 0 20px;text-shadow:0 3px 28px rgba(0,0,0,.65)}
+.hero-home .lede{max-width:610px;font-size:clamp(16px,1.45vw,19px);line-height:1.7;text-shadow:0 2px 14px rgba(0,0,0,.9)}
+.hero-home .hero-actions{margin-top:28px}
+.hero-home .hero-world-teaser{position:absolute;right:0;bottom:26px;z-index:2}
+.hero-home .hero-note{display:none}
+.signal-strip{position:relative;z-index:2}
+.home-discover{padding-top:64px}
+.home-discover .discovery-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.discovery-card{min-height:190px}
+@media(max-width:900px){
+ .hero-home{height:68svh;min-height:560px}
+ .hero-home-image{object-position:55% center}
+ .hero-home .hero-copy{width:70%}
+ .home-discover .discovery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+ .hero-home{height:76svh;min-height:620px;max-height:760px}
+ .hero-home-image{object-position:58% center}
+ .hero-home-shade{background:linear-gradient(0deg,rgba(4,6,10,.96) 0%,rgba(4,6,10,.70) 43%,rgba(4,6,10,.12) 100%)}
+ .hero-home-content{width:min(100% - 32px,var(--bbc-container));align-items:flex-end;padding-block:36px 92px}
+ .hero-home .hero-copy{width:100%;padding:0}
+ .hero-home h1{font-size:clamp(40px,11.5vw,58px)}
+ .hero-home .lede{font-size:15px;line-height:1.6}
+ .hero-home .hero-world-teaser{left:0;right:auto;bottom:18px}
+ .home-discover{padding-top:48px}
+ .home-discover .discovery-grid{grid-template-columns:1fr}
+ .discovery-card{min-height:160px}
+}
