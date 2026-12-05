@@ -280,7 +280,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
 
 /* Full-width cinematic homepage hero */
-.hero-home{min-height:clamp(650px,78svh,900px);height:78svh;max-height:900px;align-items:stretch;background:#07090d url("../images/bydysawd-cymru-banner.jpg") center 44%/cover no-repeat}
+.hero-home{min-height:clamp(650px,78svh,900px);height:78svh;max-height:900px;align-items:stretch;background:#07090d}
 .hero-home::before{z-index:0;background:linear-gradient(90deg,rgba(5,7,11,.94) 0%,rgba(5,7,11,.78) 30%,rgba(5,7,11,.30) 62%,rgba(5,7,11,.10) 100%),linear-gradient(0deg,rgba(5,7,11,.78) 0%,transparent 34%,rgba(5,7,11,.16) 100%)}
 .hero-home::after{z-index:-1;background:linear-gradient(135deg,rgba(8,10,15,.25),transparent 55%)}
 .hero-home .hero-grid{position:relative;z-index:1;width:min(100% - 52px,var(--bbc-container));height:100%;min-height:inherit;display:flex;align-items:center;padding-block:clamp(60px,9vh,110px)}
@@ -381,4 +381,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
  .home-discover{padding-top:48px}
  .home-discover .discovery-grid{grid-template-columns:1fr}
  .discovery-card{min-height:160px}
+}
+
+
+/* Homepage refinement — keep the panoramic artwork clear behind the copy */
+.hero-home .hero-copy {
+  background: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
 }
