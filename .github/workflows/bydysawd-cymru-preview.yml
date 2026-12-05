@@ -1,0 +1,43 @@
+name: Bydysawd Cymru — Development Preview
+
+on:
+  push:
+    branches:
+      - website/homepage-banner-overlay
+    paths:
+      - "redesign-preview/**"
+      - ".github/workflows/bydysawd-cymru-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package-preview:
+    name: Package development preview
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out development branch
+        uses: actions/checkout@v4
+
+      - name: Upload preview site
+        uses: actions/upload-artifact@v4
+        with:
+          name: bydysawd-cymru-preview
+          path: redesign-preview/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Add preview instructions
+        run: |
+          {
+            echo "## Bydysawd Cymru development preview"
+            echo ""
+            echo "The preview files have been packaged as the **bydysawd-cymru-preview** artifact."
+            echo ""
+            echo "Download the artifact from this workflow run, extract it, then open:"
+            echo ""
+            echo `redesign-preview/bydysawd-cymru/index.html`
+            echo ""
+            echo "This workflow does not publish to GitHub Pages or change the live site."
+          } >> "$GITHUB_STEP_SUMMARY"
