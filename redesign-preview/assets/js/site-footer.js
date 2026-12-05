@@ -1,7 +1,10 @@
 (() => {
   const root = "/redesign-preview";
   const socials = [
-    // Add confirmed official profile URLs here once supplied.
+    { label: "Instagram", url: "https://www.instagram.com/bydysawdcymru/" },
+    { label: "Facebook", url: "https://www.facebook.com/share/1Dx8vC5g46/?mibextid=wwXIfr" },
+    { label: "YouTube", url: "https://www.youtube.com/@bydysawdcymru" },
+    { label: "TikTok", url: "https://www.tiktok.com/@bydysawdcymru?_r=1&_t=ZG-9BsEfRCpdxp" }
   ];
   const footer = document.createElement("footer");
   footer.className = "vizard-site-footer";
@@ -45,7 +48,7 @@
     .vizard-footer-explore h2,.vizard-footer-social h2{margin:2px 0 14px;color:#ffa726;font-size:12px;letter-spacing:.15em;text-transform:uppercase}
     .vizard-footer-explore a{display:block;width:max-content;max-width:100%;margin:7px 0;color:#c9c8d5;text-decoration:none}
     .vizard-footer-explore a:hover,.vizard-footer-bottom a:hover{color:#00e8ff}
-    .vizard-footer-social-links{display:flex;gap:10px;flex-wrap:wrap}
+    .vizard-social-links{display:flex;gap:10px;flex-wrap:wrap}
     .vizard-social-link{display:inline-flex;align-items:center;justify-content:center;padding:8px 12px;border:1px solid rgba(255,255,255,.18);border-radius:3px;color:#eee;text-decoration:none;font-size:12px}
     .vizard-social-note{color:#8f91a2;font-size:12px;margin-top:10px}
     .vizard-footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);color:#8f91a2;font-size:10px;letter-spacing:.06em}
