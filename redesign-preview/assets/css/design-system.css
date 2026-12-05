@@ -390,3 +390,37 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
 }
+
+
+/* Mobile homepage spacing refinement — reduce crowding on narrow screens */
+@media(max-width:650px){
+  .hero-home{height:auto;min-height:680px;max-height:none}
+  .hero-home-image{object-position:60% center}
+  .hero-home-shade{
+    background:linear-gradient(0deg,rgba(4,6,10,.97) 0%,rgba(4,6,10,.78) 48%,rgba(4,6,10,.18) 100%);
+  }
+  .hero-home-content{
+    min-height:680px;
+    padding-block:34px 104px;
+    align-items:flex-end;
+  }
+  .hero-home .hero-copy{max-width:100%;padding:0}
+  .hero-home .hero-kicker{font-size:9px;letter-spacing:.12em;margin-bottom:14px}
+  .hero-home h1{
+    max-width:100%;
+    font-size:clamp(36px,9.2vw,43px);
+    line-height:1.08;
+    letter-spacing:-.045em;
+    margin-bottom:14px;
+  }
+  .hero-home .lede{max-width:34em;font-size:14px;line-height:1.55}
+  .hero-home .hero-actions{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:9px;
+    margin-top:20px;
+  }
+  .hero-home .button{min-height:44px;padding:11px 14px;font-size:8px}
+  .hero-home .hero-world-teaser{bottom:18px}
+}
