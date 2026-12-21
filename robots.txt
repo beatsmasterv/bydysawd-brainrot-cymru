@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /legacy-live/
+Disallow: /redesign-preview/
+Disallow: /legacy/
+Sitemap: https://bydysawd.cymru/sitemap.xml
